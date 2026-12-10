@@ -11,7 +11,7 @@ Joining data sets can be deceptively tricky. It is important to keep in mind tha
 
 You'll use some of these skills in the milestone below.
 
-To learn more about the variables contained in the data set(s), refer to the data dictionaries: https://rstudio.github.io/academy-tidyverse-solar-power/assets/illuminance_dictionary.html and https://rstudio.github.io/academy-tidyverse-solar-power/assets/precip_dictionary.html
+To learn more about the variables contained in the data set(s), refer to the data dictionaries: https://rstudio.github.io/academy-tidyverse-solar-power/milestones/assets/illuminance_dictionary.html and https://rstudio.github.io/academy-tidyverse-solar-power/milestones/assets/precip_dictionary.html
 
 # Milestone
 
@@ -109,7 +109,7 @@ Your task is to use `precip` and what you've learned about the dplyr package to 
 
 *Hints*:
 * Your table should no longer have the `lat` and `lon` variables
-* Learn more about the variables in `precip` in the data dictionary: https://rstudio.github.io/academy-tidyverse-solar-power/assets/precip_dictionary.html
+* Learn more about the variables in `precip` in the data dictionary: https://rstudio.github.io/academy-tidyverse-solar-power/milestones/assets/precip_dictionary.html
 * You will need to rename some columns in `precip` -- replace the column names on the right with the new names on the left:
 
 | New name          | Old name    |
